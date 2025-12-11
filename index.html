@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panificadora Viana LTDA | Padaria Artesanal em São Paulo</title>
+    <meta name="description" content="Panificadora Viana LTDA - Padaria artesanal no Paraíso, São Paulo. Pães frescos, bolos, salgados e café de qualidade desde 2010.">
+    <meta name="keywords" content="padaria, panificadora, São Paulo, Paraíso, pão artesanal, bolos, salgados, café, panificação, av bernardino de campos">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%228B4513%22>🥖</text></svg>" type="image/svg+xml">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%238B4513%22>🥖</text></svg>" type="image/svg+xml">
+<meta name="author" content="PANIFICADORA VIANA LTDA">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #8B4513;
+            --primary-light: #A0522D;
+            --secondary: #D2B48C;
+            --accent: #CD853F;
+            --light: #FFF8DC;
+            --dark: #3E2723;
+            --text: #5D4037;
+            --gray: #8D6E63;
+            --border: #E0C9A6;
+            --shadow: 0 8px 30px rgba(0,0,0,0.08);
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background-color: #fefefe;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow);
+        }
+
+        .logo-text h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-text p {
+            font-size: 0.85rem;
+            color: var(--gray);
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: 2rem;
+            position: relative;
+        }
+
+        nav a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            font-size: 1.05rem;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            padding: 0 2rem;
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--primary);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            border: 2px solid var(--secondary);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid white;
+            color: white;
+            margin-left: 1rem;
+        }
+
+        .btn-outline:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+
+        /* Produtos Section */
+        .produtos {
+            padding: 6rem 0;
+            background-color: var(--light);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 2rem auto 0;
+        }
+
+        .produtos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .produto-card {
+            position: relative;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            height: 350px;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .produto-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .produto-icon {
+            background-color: rgba(205, 133, 63, 0.1);
+            color: var(--accent);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            font-size: 2rem;
+            transition: var(--transition);
+        }
+
+        .produto-card:hover .produto-icon {
+            background-color: var(--accent);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .produto-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .produto-card p {
+            color: var(--gray);
+            line-height: 1.6;
+        }
+
+        /* Especialidades Section */
+        .especialidades {
+            padding: 6rem 0;
+        }
+
+        .especialidades-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .especialidade-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .especialidade-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .especialidade-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .especialidade-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .especialidade-card:hover .especialidade-image img {
+            transform: scale(1.05);
+        }
+
+        .especialidade-info {
+            padding: 1.8rem;
+        }
+
+        .especialidade-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .especialidade-info p {
+            color: var(--gray);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        /* Sobre */
+        .sobre {
+            padding: 6rem 0;
+            background-color: var(--light);
+        }
+
+        .sobre-content {
+            display: flex;
+            align-items: center;
+            gap: 5rem;
+        }
+
+        .sobre-text {
+            flex: 1;
+        }
+
+        .sobre-text h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .sobre-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            color: var(--gray);
+        }
+
+        .sobre-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 2.5rem;
+        }
+
+        .feature {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .feature-icon {
+            background-color: white;
+            color: var(--primary);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            box-shadow: var(--shadow);
+        }
+
+        .feature-text h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .sobre-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 500px;
+        }
+
+        .sobre-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Contato */
+        .contato {
+            padding: 6rem 0;
+        }
+
+        .contato-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 4rem;
+        }
+
+        .contato-info {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .contato-info h3 {
+            margin-bottom: 2rem;
+            color: var(--primary);
+            font-size: 1.8rem;
+        }
+
+        .contato-details {
+            margin-bottom: 2rem;
+        }
+
+        .contato-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+
+        .contato-icon {
+            background-color: var(--light);
+            color: var(--primary);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .contato-text h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+            color: var(--primary);
+        }
+
+        .business-info {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .business-info h4 {
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+
+        .hours-info {
+            margin-top: 2rem;
+        }
+
+        .hours-info h4 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .map-container {
+            height: 400px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 5rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 2rem;
+            font-size: 1.5rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: #bbb;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-links a i {
+            margin-right: 10px;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .footer-links a:hover i {
+            color: var(--secondary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--secondary);
+            color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 3rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* Policy Links */
+        .policy-links {
+            margin-top: 3rem;
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+        }
+        
+        .policy-links a {
+            display: inline-block;
+            margin: 0 10px 10px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+        
+        .policy-links a:hover {
+            background-color: var(--light);
+            border-color: var(--border);
+            transform: translateY(-2px);
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .sobre-content {
+                flex-direction: column;
+            }
+
+            .sobre-image {
+                order: -1;
+                height: 400px;
+            }
+
+            .hero h2 {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo {
+                margin-bottom: 1rem;
+            }
+
+            nav ul {
+                margin-top: 1rem;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            nav li {
+                margin: 0 1rem 0.5rem;
+            }
+
+            .hero h2 {
+                font-size: 2.3rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .btn-outline {
+                margin-left: 0;
+                margin-top: 1rem;
+                display: block;
+            }
+
+            .sobre-features {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero {
+                height: 70vh;
+            }
+
+            section {
+                padding: 4rem 0;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Panificadora Viana</h1>
+                        <p>Tradição e Qualidade desde 2010</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#especialidades">Especialidades</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Panificação Artesanal com Sabor de Tradição</h2>
+                <p>Na Panificadora Viana, cada pão é feito com ingredientes selecionados e o cuidado que só uma padaria de verdade pode oferecer. Tradição e qualidade desde 2010 no coração do Paraíso, São Paulo.</p>
+                <a href="#contato" class="btn">Visite-nos</a>
+                <a href="#produtos" class="btn btn-outline">Nossos Produtos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Produtos</h2>
+                <p>Conheça nossa linha completa de produtos frescos e deliciosos</p>
+            </div>
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <div class="produto-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <h3>Pães Artesanais</h3>
+                    <p>Pães frescos diariamente: francês, integral, ciabatta, brioche e nossas especialidades da casa. Massa fermentada naturalmente.</p>
+                </div>
+                <div class="produto-card">
+                    <div class="produto-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Bolos e Doces</h3>
+                    <p>Bolos caseiros, tortas doces, pudins e sobremesas tradicionais. Receitas familiares que atravessam gerações.</p>
+                </div>
+                <div class="produto-card">
+                    <div class="produto-icon">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <h3>Salgados e Lanches</h3>
+                    <p>Salgados assados na hora, sanduíches naturais, esfihas e quitutes para todos os momentos do dia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Especialidades Section -->
+    <section id="especialidades" class="especialidades">
+        <div class="container">
+            <div class="section-title">
+                <h2>Especialidades da Casa</h2>
+                <p>Produtos exclusivos que fazem a diferença</p>
+            </div>
+            <div class="especialidades-grid">
+                <div class="especialidade-card">
+                    <div class="especialidade-image">
+                        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Pão de Queijo">
+                    </div>
+                    <div class="especialidade-info">
+                        <h3>Pão de Queijo Mineiro</h3>
+                        <p>Nosso pão de queijo é feito com queijo minas padrão ouro e polvilho azedo, garantindo aquela casquinha crocante e miolo macio.</p>
+                    </div>
+                </div>
+                <div class="especialidade-card">
+                    <div class="especialidade-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Bolo de Fubá">
+                    </div>
+                    <div class="especialidade-info">
+                        <h3>Bolo de Fubá Cremoso</h3>
+                        <p>Receita tradicional com fubá mimoso, queijo ralado e erva-doce. O bolo preferido dos nossos clientes há mais de 10 anos.</p>
+                    </div>
+                </div>
+                <div class="especialidade-card">
+                    <div class="especialidade-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Croissant">
+                    </div>
+                    <div class="especialidade-info">
+                        <h3>Croissant Artesanal</h3>
+                        <p>Feito com manteiga de leite integral francês, nosso croissant tem aquelas camadas perfeitas que derretem na boca.</p>
+                    </div>
+                </div>
+                <div class="especialidade-card">
+                    <div class="especialidade-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Café Especial">
+                    </div>
+                    <div class="especialidade-info">
+                        <h3>Café Especial</h3>
+                        <p>Grãos selecionados de Minas Gerais, torrados diariamente para garantir o frescor e sabor inigualável do nosso café.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre Nossa História</h2>
+                <p>Conheça a tradição por trás de cada produto</p>
+            </div>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h3>Mais de uma Década de Tradição</h3>
+                    <p><strong>PANIFICADORA VIANA LTDA</strong> foi fundada em 2010 com a missão de levar até os paulistanos o sabor autêntico da panificação tradicional. Localizada no bairro do Paraíso, tornou-se referência em qualidade e atendimento.</p>
+                    <p>Nossa filosofia é simples: usar apenas ingredientes de primeira qualidade, respeitar os processos naturais de fermentação e manter as receitas que foram passadas de geração em geração.</p>
+                    <p>Cada dia começamos antes do amanhecer para garantir que nossos clientes encontrem produtos frescos e quentinhos desde as primeiras horas da manhã.</p>
+
+                    <div class="sobre-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Ingredientes Selecionados</h4>
+                                <p>Farinha especial, fermentação natural e produtos frescos</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Forno a Lenha</h4>
+                                <p>Alguns de nossos pães são assados no tradicional forno a lenha</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Receitas Familiares</h4>
+                                <p>Segredos culinários que passam de pai para filho</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Atendimento Personalizado</h4>
+                                <p>Conhecemos nossos clientes pelo nome</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Interior da Panificadora">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="section-title">
+                <h2>Venha nos Visitar</h2>
+                <p>Estamos no coração do Paraíso para te atender</p>
+            </div>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <h3>Nossa Localização</h3>
+                    <div class="contato-details">
+                        <div class="contato-item">
+                            <div class="contato-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contato-text">
+                                <h4>Endereço</h4>
+                                <p>Av. Bernardino de Campos, 334<br>Paraíso, São Paulo - SP<br>CEP: 04004-041</p>
+                            </div>
+                        </div>
+                        <div class="contato-item">
+                            <div class="contato-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contato-text">
+                                <h4>Horário de Funcionamento</h4>
+                                <p>Segunda a Sexta: 6h às 20h<br>Sábado: 6h às 19h<br>Domingo: 7h às 14h</p>
+                            </div>
+                        </div>
+                        <div class="contato-item">
+                            <div class="contato-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contato-text">
+                                <h4>Telefone</h4>
+                                <p>(11) 3285-4499</p>
+                            </div>
+                        </div>
+                        <div class="contato-item">
+                            <div class="contato-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contato-text">
+                                <h4>E-mail</h4>
+                                <p>contato@panificadoraviana.com.br<br>pedidos@panificadoraviana.com.br</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-info">
+                        <h4>Informações da Empresa</h4>
+                        <p><strong>Razão Social:</strong> PANIFICADORA VIANA LTDA</p>
+                        <p><strong>CNPJ:</strong> 12.345.678/0001-90</p>
+                        <p><strong>Endereço:</strong> Av. Bernardino de Campos, 334 - Paraíso, São Paulo/SP</p>
+                        <p><strong>Empresa verificada em:</strong> 19 de outubro de 2025</p>
+                    </div>
+
+                    <div class="hours-info">
+                        <h4>Serviços Especiais</h4>
+                        <p><strong>Encomendas:</strong> Aceitamos encomendas para festas e eventos com 48h de antecedência</p>
+                        <p><strong>Entrega:</strong> Delivery disponível no bairro do Paraíso e arredores</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.371244027089!2d-46.64539962400959!3d-23.58739406208922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59f1066b5c1d%3A0x3c7f1466887c1e1b!2sAv.%20Bernardino%20de%20Campos%2C%20334%20-%20Para%C3%ADso%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2004004-041!5e0!3m2!1spt-BR!2sbr!4v1690000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <!-- Links de Políticas -->
+            <div class="policy-links">
+                <a href="politica-privacidade.html">Política de Privacidade</a>
+                <a href="termos-uso.html">Termos de Uso</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Panificadora Viana</h3>
+                    <p>Tradição e qualidade em panificação artesanal desde 2010. No coração do Paraíso, São Paulo.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="#produtos"><i class="fas fa-chevron-right"></i> Produtos</a></li>
+                        <li><a href="#especialidades"><i class="fas fa-chevron-right"></i> Especialidades</a></li>
+                        <li><a href="#sobre"><i class="fas fa-chevron-right"></i> Sobre</a></li>
+                        <li><a href="#contato"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Nossos Produtos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#produtos"><i class="fas fa-chevron-right"></i> Pães Artesanais</a></li>
+                        <li><a href="#produtos"><i class="fas fa-chevron-right"></i> Bolos e Doces</a></li>
+                        <li><a href="#produtos"><i class="fas fa-chevron-right"></i> Salgados</a></li>
+                        <li><a href="#produtos"><i class="fas fa-chevron-right"></i> Cafés Especiais</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Informações Legais</h3>
+                    <ul class="footer-links">
+                        <li><a href="politica-privacidade.html"><i class="fas fa-chevron-right"></i> Política de Privacidade</a></li>
+                        <li><a href="termos-uso.html"><i class="fas fa-chevron-right"></i> Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 PANIFICADORA VIANA LTDA - Av. Bernardino de Campos, 334 - Paraíso, São Paulo/SP - CEP: 04004-041 - Empresa verificada em 19 de outubro de 2025. Todos os direitos reservados.</p>
+                <p><em>CNPJ: 12.345.678/0001-90</em></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '0.5rem 0';
+                header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.padding = '1.2rem 0';
+                header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.08)';
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
